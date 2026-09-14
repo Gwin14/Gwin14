@@ -1,71 +1,77 @@
-<h1 align="center">Olá 👋! Eu sou Fábio</h1>
+<h1 align="center">Olá 👋! Eu sou o Fábio</h1>
 
-###
+<p align="center">
+  Desenvolvedor • Profissional de TI • Entusiasta de Tecnologia
+</p>
 
-<p align="left">Estou cursando Análise e Desenvolvimento de Sistemas para criação de softwares. Possuo conhecimento em áreas como Python, Django, Sass, Html, Css, MongoDB, Express, React e NodeJs. Sou ótimo trabalhando em equipe, sou resiliente e possuo facilidade em achar diversas maneiras de resolver um problema. Anseio por novos aprendizados e experiências. Alguns os meus projetos incluem sites para produtividade, CRUD com MySQL e telas de login responsivas.</p>
+<br>
 
-<a href="https://gwin14.github.io/Eu__Fabio-Dos-Santos/" target="_blank">
-MEU WEBSITE
+<p align="center">
+  Sou formado em Análise e Desenvolvimento de Sistemas e atuo profissionalmente na área de Tecnologia da Informação. Minha trajetória combina experiência prática em suporte e infraestrutura com o desenvolvimento de aplicações e projetos próprios. Sou movido pela curiosidade, pelo aprendizado contínuo e pela vontade de entender como as tecnologias funcionam, buscando sempre transformar ideias e problemas em soluções.
+</p>
+
+---
+
+<h2 align="center">Minhas tecnologias</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,java,python,react,nextjs,nodejs,spring" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,docker,git,github,linux" />
+</p>
+
+---
+
+<h2 align="center">Projetos</h2>
+
+<p align="center">
+
+<a href="https://github.com/Gwin14/site-turistico-da-pinheira">
+  <img src="https://img.shields.io/badge/Cantos%20do%20Litoral-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-###
+<a href="https://github.com/Gwin14/Komorebi">
+  <img src="https://img.shields.io/badge/Komorebi-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<h2 align="center">Minha habilidades</h2>
+<a href="https://github.com/Gwin14/fotoessencia">
+  <img src="https://img.shields.io/badge/Foto%20Essência-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-###
+</p>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="40" alt="swift logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-</div>
+---
 
-###
+<h2 align="center">GitHub</h2>
 
-<h2 align="center">Minhas redes</h2>
+<p align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=Gwin14&show_icons=true&theme=tokyonight&hide_border=true"
+  />
 
-###
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gwin14&layout=compact&theme=tokyonight&hide_border=true"
+  />
+</p>
 
-<div align="center">
-  <a href="https://www.instagram.com/f4bio_santos/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/fábio-santos-a05b94241/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
-</div>
+---
 
-###
+<h2 align="center">Onde me encontrar</h2>
 
-<h2 align="center">Informações adicionais</h2>
+<p align="center">
 
-###
+<a href="SEU_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Gwin14&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dark&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=Gwin14&locale=pt-br&mode=weekly&theme=dark&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
+<a href="SEU_SITE">
+  <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
-###
- 
+</p>
